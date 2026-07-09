@@ -1,0 +1,7 @@
+[
+  { "id": "showcase-1", "imageSeed": "ismtc-1", "label": "Actors", "icon": "film-slate" },
+  { "id": "showcase-2", "imageSeed": "ismtc-2", "label": "Dancers", "icon": "person-simple-run" },
+  { "id": "showcase-3", "imageSeed": "ismtc-3", "label": "Singers", "icon": "music-notes" },
+  { "id": "showcase-4", "imageSeed": "ismtc-4", "label": "Comedians", "icon": "microphone-stage" },
+  { "id": "showcase-5", "imageSeed": "ismtc-5", "label": "Influencers", "icon": "sparkles" }
+]

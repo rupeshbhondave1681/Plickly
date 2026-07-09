@@ -1,0 +1,34 @@
+[
+  {
+    "id": "actors",
+    "label": "Actors",
+    "stat": "3.2K creators",
+    "tilt": -6,
+    "icon": "film-slate",
+    "imageSeed": "ismtc-actors"
+  },
+  {
+    "id": "singers",
+    "label": "Singers",
+    "stat": "1.8K creators",
+    "tilt": 4,
+    "icon": "music-notes",
+    "imageSeed": "ismtc-singers"
+  },
+  {
+    "id": "dancers",
+    "label": "Dancers",
+    "stat": "2.6K creators",
+    "tilt": -3,
+    "icon": "person-simple-run",
+    "imageSeed": "ismtc-dancers"
+  },
+  {
+    "id": "comedians",
+    "label": "Comedians",
+    "stat": "940 creators",
+    "tilt": 7,
+    "icon": "microphone-stage",
+    "imageSeed": "ismtc-comedians"
+  }
+]

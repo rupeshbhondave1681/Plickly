@@ -1,0 +1,26 @@
+[
+  {
+    "id": "collaborate-brands",
+    "icon": "hand-raised",
+    "title": "Collaborate with brands",
+    "body": "If you value your own brand, brands will value you."
+  },
+  {
+    "id": "loyal-fanbase",
+    "icon": "heart",
+    "title": "Build a loyal fanbase",
+    "body": "Turn followers into a community that shows up every time."
+  },
+  {
+    "id": "recurring-income",
+    "icon": "arrow-path",
+    "title": "Develop recurring income",
+    "body": "Memberships that keep your best fans paying, month after month."
+  },
+  {
+    "id": "monetize-work",
+    "icon": "banknotes",
+    "title": "Monetize your creative work",
+    "body": "Every post becomes an asset, priced on your own terms."
+  }
+]

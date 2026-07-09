@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ananya",
+    "name": "Ananya R.",
+    "role": "Playback Singer, Hyderabad",
+    "quote": "Went from phone covers to a paid brand jingle in 4 months.",
+    "avatarSeed": "Ananya"
+  },
+  {
+    "id": "rehan",
+    "name": "Rehan K.",
+    "role": "Stand-up Comedian, Mumbai",
+    "quote": "Booked three open-mics from one talent competition.",
+    "avatarSeed": "Rehan"
+  },
+  {
+    "id": "priya-meher",
+    "name": "Priya & Meher",
+    "role": "Dance Duo, Bengaluru",
+    "quote": "Feels like an agency built by creators, for creators.",
+    "avatarSeed": "PriyaMeher"
+  }
+]

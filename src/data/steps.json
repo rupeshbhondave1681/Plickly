@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sign-up",
+    "icon": "user-plus",
+    "title": "Sign up",
+    "body": "Set up your free personal creator page."
+  },
+  {
+    "id": "launch",
+    "icon": "rocket-launch",
+    "title": "Launch in 30 seconds",
+    "body": "Add your info, post content, get your page link."
+  },
+  {
+    "id": "earn",
+    "icon": "currency-rupee",
+    "title": "Share & start earning",
+    "body": "Most creators earn within minutes of launch."
+  }
+]

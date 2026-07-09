@@ -1,0 +1,10 @@
+[
+  { "id": "actors", "label": "Actors", "icon": "film-slate" },
+  { "id": "singers", "label": "Singers", "icon": "music-notes" },
+  { "id": "dancers", "label": "Dancers", "icon": "person-simple-run" },
+  { "id": "comedians", "label": "Comedians", "icon": "microphone-stage" },
+  { "id": "models", "label": "Models", "icon": "camera" },
+  { "id": "influencers", "label": "Influencers", "icon": "sparkles" },
+  { "id": "artists", "label": "Artists", "icon": "paint-brush-broad" },
+  { "id": "podcasters", "label": "Podcasters", "icon": "megaphone" }
+]
